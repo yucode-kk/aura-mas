@@ -1,0 +1,46 @@
+# ==================== IDE ====================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ==================== OS ====================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==================== Claude ====================
+.claude/
+CLAUDE.md
+CONTEXT.md
+
+# ==================== Logs ====================
+*.log
+logs/
+
+# ==================== Secrets ====================
+.env
+.env.local
+.env.*.local
+
+# ==================== WorkBuddy ====================
+.workbuddy/
+
+# ==================== Debug ====================
+.chrome-devtools-profile/
+nul
+animation_ratio_after_fix.png
+animation_ratio_current.png
+llm-animation.html
+
+# ==================== Scratch Notes ====================
+画像问题.txt
+小米MiMo-V2.5-ASR.txt
+
+# ==================== Docs ====================
+docs/
+docs/superpowers/
+Python-backend/tests/
+combined_mobile_prototype.html
+相关书籍pdf/
